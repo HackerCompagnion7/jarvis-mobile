@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/bubble_root"
+    android:layout_width="60dp"
+    android:layout_height="60dp"
+    android:background="@android:color/transparent">
+
+    <!-- Pulsing Outer Ring -->
+    <View
+        android:id="@+id/pulse_ring"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@android:color/holo_blue_light"
+        android:alpha="0.3" />
+
+    <!-- Core Floating Orb Icon -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_gravity="center"
+        android:elevation="6dp"
+        android:backgroundTint="#0F172A"> <!-- Slate 900 -->
+
+        <ImageView
+            android:id="@+id/bubble_icon"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_gravity="center"
+            android:src="@android:drawable/ic_btn_speak_now"
+            android:contentDescription="Edge Assistant Floating Controller" />
+            
+    </androidx.cardview.widget.CardView>
+</FrameLayout>

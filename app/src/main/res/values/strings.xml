@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Edge Assistant</string>
+    <string name="accessibility_service_label">Edge Accessibility Engine</string>
+    <string name="accessibility_service_description">Enables Edge Assistant to read on-screen components, simulate taps, and input text via AI control commands.</string>
+</resources>

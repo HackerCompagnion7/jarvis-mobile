@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/panel_container"
+    android:layout_width="320dp"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="#1E293B" 
+    android:padding="16dp"
+    android:elevation="12dp">
+
+    <!-- Header Block -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp">
+
+        <TextView
+            android:id="@+id/panel_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Edge Assistant"
+            android:textColor="#F8FAFC"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/panel_status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/panel_title"
+            android:text="Listo para escuchar"
+            android:textColor="#38BDF8"
+            android:textSize="12sp" />
+
+        <ImageView
+            android:id="@+id/btn_close_panel"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_alignParentEnd="true"
+            android:src="@android:drawable/ic_menu_close_clear_cancel"
+            android:contentDescription="Minimize panel" />
+    </RelativeLayout>
+
+    <!-- Visual Sound/Waveform placeholder or active task -->
+    <LinearLayout
+        android:id="@+id/transcript_box"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:background="#0F172A"
+        android:orientation="vertical"
+        android:padding="10dp"
+        android:layout_marginBottom="12dp">
+
+        <TextView
+            android:id="@+id/txt_transcription"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text="Presiona el microfono o di el Wake Word..."
+            android:textColor="#94A3B8"
+            android:textSize="14sp"
+            android:scrollbars="vertical" />
+    </LinearLayout>
+
+    <!-- Manual Text Command Input -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="12dp">
+
+        <EditText
+            android:id="@+id/input_manual_command"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:background="#0F172A"
+            android:hint="Escribe un comando..."
+            android:textColorHint="#475569"
+            android:textColor="#FFFFFF"
+            android:paddingHorizontal="10dp"
+            android:textSize="14sp"
+            android:inputType="text" />
+
+        <ImageButton
+            android:id="@+id/btn_send_manual"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="#38BDF8"
+            android:src="@android:drawable/ic_menu_send"
+            android:layout_marginStart="8dp"
+            android:contentDescription="Submit text command" />
+    </LinearLayout>
+
+    <!-- Toolbar controls -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <Button
+            android:id="@+id/btn_mic_toggle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Escuchar"
+            android:textSize="12sp"
+            android:backgroundTint="#0EA5E9" />
+
+        <TextView
+            android:id="@+id/txt_active_tool"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:text="Mistral: Conectado"
+            android:textColor="#10B981"
+            android:textSize="12sp"
+            android:textStyle="italic" />
+    </RelativeLayout>
+</LinearLayout>
